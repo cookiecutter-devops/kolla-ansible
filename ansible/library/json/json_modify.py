@@ -6,6 +6,8 @@
 # Copyright 2021, Vladimir Botka <vbotka@gmail.com>
 # GNU General Public License v3.0+ https://www.gnu.org/licenses/gpl-3.0.txt
 # (https://www.gnu.org/licenses/license-compatibility.en.html)
+#
+#
 # https://github.com/vbotka/ansible-examples/blob/master/examples/example-256/plugins/modules/json_modify.py
 
 from __future__ import absolute_import, division, print_function
